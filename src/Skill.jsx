@@ -48,10 +48,11 @@ function About() {
             <div className="rounded-2xl border border-white/10 bg-[#111111] p-6 transition duration-300 hover:border-[#ed1745]/40 sm:p-8">
               <p className="text-lg font-semibold leading-8 text-gray-200">
                 I'm <span className="text-white">Amod Shrestha</span>, a
-                Computing student with a strong interest in web development
+                Computing graduate with a strong interest in web development
                 and software engineering. I enjoy building responsive web
                 applications and solving real-world problems through
-                technology.
+                technology. I'm continuously learning new technologies and 
+                looking forward to growing as a web developer.
               </p>
             </div>
 
