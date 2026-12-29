@@ -5,36 +5,6 @@ import movie from "./assets/moviewebsite.png";
 
 function Projects() {
 
-  const projects = [
-    {
-      number: "01",
-      category: "FULL STACK · 2026",
-      title: "Clothing E-Commerce",
-      description:
-        "An online shopping platform for browsing products, managing categories and handling shopping experiences.",
-      technologies: ["React", "Node.js", "MongoDB"],
-      image: eCommerce,
-    },
-    {
-      number: "02",
-      category: "FRONTEND · 2026",
-      title: "Movie Browsing Website",
-      description:
-        "A movie discovery application featuring API integration, movie listings and search functionality.",
-      technologies: ["React", "JavaScript", "API"],
-      image: movie,
-    },
-    {
-      number: "03",
-      category: "MERN STACK · 2026",
-      title: "Expense Manager",
-      description:
-        "An expense management application for tracking transactions, managing categories and organizing finances.",
-      technologies: ["React", "Express", "MongoDB"],
-      image: expensetracker,
-    }
-  ];
-
   return (
     <section id="work" className="bg-[#090909] px-6 py-28">
 
@@ -76,10 +46,8 @@ function Projects() {
         {/* Projects Grid */}
         <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
 
-          {projects.map((project) => (
-
+          {/* Clothing E-Commerce */}
             <div
-              key={project.number}
               className="group overflow-hidden rounded-2xl border border-white/10 bg-[#111111] transition-all duration-500 hover:-translate-y-2 hover:border-[#ed1745]/40 hover:shadow-2xl hover:shadow-[#ed1745]/10"
             >
 
@@ -87,8 +55,8 @@ function Projects() {
               <div className="relative h-60 overflow-hidden bg-[#171717]">
 
                 <img
-                  src={project.image}
-                  alt={`${project.title} website preview`}
+                  src={eCommerce}
+                  alt="Clothing E-Commerce website preview"
                   className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
 
@@ -97,15 +65,24 @@ function Projects() {
 
                 {/* Project Number */}
                 <span className="absolute left-5 top-5 rounded-lg border border-white/10 bg-black/60 px-3 py-2 text-xs font-bold tracking-widest text-white backdrop-blur-md">
-                  {project.number}
+                  01
                 </span>
 
                 {/* Category */}
                 <span className="absolute bottom-5 left-5 rounded-full border border-white/10 bg-black/60 px-3 py-1.5 text-[9px] font-bold tracking-widest text-white backdrop-blur-md">
-                  {project.category.split(" · ")[0]}
+                  FULL STACK
                 </span>
 
-                
+                {/* Project Link */}
+                <a
+                  href="https://ghost-shopping.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open Clothing E-Commerce"
+                  className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-black/60 text-white backdrop-blur-md transition hover:bg-[#ed1745]"
+                >
+                  <ArrowUpRight size={17} />
+                </a>
 
               </div>
 
@@ -114,29 +91,36 @@ function Projects() {
 
                 <div className="mb-3 flex items-center justify-between">
                   <p className="text-[10px] font-bold tracking-[0.2em] text-[#ed1745]">
-                    {project.category}
+                    FULL STACK · 2026
                   </p>
                 </div>
 
                 <h3 className="text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#ed1745]">
-                  {project.title}
+                  Clothing E-Commerce
                 </h3>
 
                 <p className="mt-3 min-h-[72px] text-sm leading-7 text-gray-500">
-                  {project.description}
+                  An online shopping platform for browsing products, managing categories and handling shopping experiences.
                 </p>
 
                 {/* Technologies */}
                 <div className="mt-6 flex flex-wrap gap-2 border-t border-white/10 pt-5">
 
-                  {project.technologies.map((tech) => (
                     <span
-                      key={tech}
                       className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
                     >
-                      {tech}
+                      React
                     </span>
-                  ))}
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      Node.js
+                    </span>
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      MongoDB
+                    </span>
 
                 </div>
 
@@ -144,7 +128,169 @@ function Projects() {
 
             </div>
 
-          ))}
+          {/* Movie Browsing Website */}
+            <div
+              className="group overflow-hidden rounded-2xl border border-white/10 bg-[#111111] transition-all duration-500 hover:-translate-y-2 hover:border-[#ed1745]/40 hover:shadow-2xl hover:shadow-[#ed1745]/10"
+            >
+
+              {/* Image Preview */}
+              <div className="relative h-60 overflow-hidden bg-[#171717]">
+
+                <img
+                  src={movie}
+                  alt="Movie Browsing Website website preview"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                />
+
+                {/* Image Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10" />
+
+                {/* Project Number */}
+                <span className="absolute left-5 top-5 rounded-lg border border-white/10 bg-black/60 px-3 py-2 text-xs font-bold tracking-widest text-white backdrop-blur-md">
+                  02
+                </span>
+
+                {/* Category */}
+                <span className="absolute bottom-5 left-5 rounded-full border border-white/10 bg-black/60 px-3 py-1.5 text-[9px] font-bold tracking-widest text-white backdrop-blur-md">
+                  FRONTEND
+                </span>
+
+                {/* Project Link */}
+                <a
+                  href="https://github.com/Amodshrestha13/Movie-Details-Website-frontend-API-handling-.git"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open Movie Browsing Website"
+                  className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-black/60 text-white backdrop-blur-md transition hover:bg-[#ed1745]"
+                >
+                  <ArrowUpRight size={17} />
+                </a>
+
+              </div>
+
+              {/* Project Information */}
+              <div className="p-6">
+
+                <div className="mb-3 flex items-center justify-between">
+                  <p className="text-[10px] font-bold tracking-[0.2em] text-[#ed1745]">
+                    FRONTEND · 2026
+                  </p>
+                </div>
+
+                <h3 className="text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#ed1745]">
+                  Movie Browsing Website
+                </h3>
+
+                <p className="mt-3 min-h-[72px] text-sm leading-7 text-gray-500">
+                  A movie discovery application featuring API integration, movie listings and search functionality.
+                </p>
+
+                {/* Technologies */}
+                <div className="mt-6 flex flex-wrap gap-2 border-t border-white/10 pt-5">
+
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      React
+                    </span>
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      JavaScript
+                    </span>
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      API
+                    </span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          {/* Expense Manager */}
+            <div
+              className="group overflow-hidden rounded-2xl border border-white/10 bg-[#111111] transition-all duration-500 hover:-translate-y-2 hover:border-[#ed1745]/40 hover:shadow-2xl hover:shadow-[#ed1745]/10"
+            >
+
+              {/* Image Preview */}
+              <div className="relative h-60 overflow-hidden bg-[#171717]">
+
+                <img
+                  src={expensetracker}
+                  alt="Expense Manager website preview"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                />
+
+                {/* Image Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10" />
+
+                {/* Project Number */}
+                <span className="absolute left-5 top-5 rounded-lg border border-white/10 bg-black/60 px-3 py-2 text-xs font-bold tracking-widest text-white backdrop-blur-md">
+                  03
+                </span>
+
+                {/* Category */}
+                <span className="absolute bottom-5 left-5 rounded-full border border-white/10 bg-black/60 px-3 py-1.5 text-[9px] font-bold tracking-widest text-white backdrop-blur-md">
+                  MERN STACK
+                </span>
+
+                {/* Project Link */}
+                <a
+                  href="https://github.com/Amodshrestha13/ExpenseManager.git"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open Expense Manager"
+                  className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-black/60 text-white backdrop-blur-md transition hover:bg-[#ed1745]"
+                >
+                  <ArrowUpRight size={17} />
+                </a>
+
+              </div>
+
+              {/* Project Information */}
+              <div className="p-6">
+
+                <div className="mb-3 flex items-center justify-between">
+                  <p className="text-[10px] font-bold tracking-[0.2em] text-[#ed1745]">
+                    MERN STACK · 2026
+                  </p>
+                </div>
+
+                <h3 className="text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#ed1745]">
+                  Expense Manager
+                </h3>
+
+                <p className="mt-3 min-h-[72px] text-sm leading-7 text-gray-500">
+                  An expense management application for tracking transactions, managing categories and organizing finances.
+                </p>
+
+                {/* Technologies */}
+                <div className="mt-6 flex flex-wrap gap-2 border-t border-white/10 pt-5">
+
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      React
+                    </span>
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      Express
+                    </span>
+                    <span
+                      className="rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-gray-400 transition-colors group-hover:border-[#ed1745]/20"
+                    >
+                      MongoDB
+                    </span>
+
+                </div>
+
+              </div>
+
+            </div>
 
         </div>
 
